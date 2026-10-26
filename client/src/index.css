@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;500;600;700&family=Quicksand:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Soft, calming palette */
+  --primary: 219 91% 93%;        /* #dbe7fd */
+  --primary-foreground: 222 47% 11%;
+  
+  --secondary: 257 88% 91%;      /* #dfd3fc */
+  --secondary-foreground: 222 47% 11%;
+  
+  --accent: 330 81% 94%;         /* Soft pink for highlights */
+  --accent-foreground: 330 40% 40%;
+  
+  --background: 0 0% 100%;
+  --foreground: 215 19% 35%;     /* Soft dark gray, not harsh black */
+  
+  --muted: 210 40% 96%;
+  --muted-foreground: 215 16% 47%;
+  
+  --card: 0 0% 100%;
+  --card-foreground: 215 19% 35%;
+  
+  --popover: 0 0% 100%;
+  --popover-foreground: 215 19% 35%;
+  
+  --border: 214 32% 91%;
+  --input: 214 32% 91%;
+  --ring: 219 91% 93%;
+  
+  --radius: 1rem;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Quicksand', sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Fredoka', sans-serif;
+    @apply font-semibold tracking-tight;
+  }
+}
+
+/* Custom scrollbar for a polished feel */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: hsl(var(--muted));
+}
+
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--secondary));
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--primary));
+}
+
+.paw-path {
+  fill: none;
+  stroke: hsl(var(--primary-foreground));
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
