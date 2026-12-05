@@ -5,15 +5,14 @@ import {
   DialogTitle,
   DialogDescription,
 } from "@/components/ui/dialog";
-import { Mail, Phone, PawPrint } from "lucide-react";
+import { Mail, PawPrint } from "lucide-react";
 
 interface ContactDialogProps {
   open: boolean;
   onOpenChange: (open: boolean) => void;
 }
 
-export const CONTACT_EMAIL = "hello@pawsforacause.club";
-export const CONTACT_PHONE = "(555) 123-PAWS";
+export const CONTACT_EMAIL = "project.pawsforacause@gmail.com";
 
 export function ContactDialog({ open, onOpenChange }: ContactDialogProps) {
   return (
@@ -46,24 +45,6 @@ export function ContactDialog({ open, onOpenChange }: ContactDialogProps) {
               </p>
               <p className="font-bold text-primary-foreground truncate" data-testid="text-contact-email">
                 {CONTACT_EMAIL}
-              </p>
-            </div>
-          </a>
-
-          <a
-            href={`tel:${CONTACT_PHONE.replace(/[^0-9+]/g, "")}`}
-            className="flex items-center gap-4 p-4 rounded-2xl bg-secondary/30 hover:bg-secondary/50 transition-colors group"
-            data-testid="link-contact-phone"
-          >
-            <div className="bg-white w-10 h-10 rounded-full flex items-center justify-center shadow-sm group-hover:scale-110 transition-transform">
-              <Phone className="w-5 h-5 text-secondary-foreground" />
-            </div>
-            <div className="flex-1 min-w-0">
-              <p className="text-xs font-semibold uppercase tracking-wider text-secondary-foreground/80">
-                Phone
-              </p>
-              <p className="font-bold text-primary-foreground" data-testid="text-contact-phone">
-                {CONTACT_PHONE}
               </p>
             </div>
           </a>
